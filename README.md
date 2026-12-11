@@ -1,4 +1,27 @@
-# Foodie Express 🛵
+# 🛵 Foodie Express: Flutter food-delivery app
+
+**Browse restaurants, filter by category, build a cart and check out, all in a polished Flutter UI.** Built week by week for the Mobile Application Development course.
+
+<p align="center">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=2A1205">
+  &nbsp;
+  <img alt="Platforms" src="https://img.shields.io/badge/runs%20on-Android%20%C2%B7%20iOS%20%C2%B7%20Web-FF6B35?style=for-the-badge&labelColor=2A1205">
+  &nbsp;
+  <img alt="Weeks 1-10" src="https://img.shields.io/badge/progress-weeks%201%E2%80%9310-FF6B35?style=for-the-badge&labelColor=2A1205">
+</p>
+
+<table>
+<tr>
+<td><img src="docs/screenshots/splash.jpg" alt="Splash screen with the Foodie Express logo"></td>
+<td><img src="docs/screenshots/home.jpg" alt="Home: search, promo banner, category chips and popular restaurants"></td>
+<td><img src="docs/screenshots/detail.jpg" alt="Food detail: Classic Beef Burger with price, rating, quantity and add to cart"></td>
+<td><img src="docs/screenshots/profile.jpg" alt="Profile with order, favourite and cart counts"></td>
+</tr>
+<tr align="center"><td><b>Splash</b></td><td><b>Home</b></td><td><b>Food detail</b></td><td><b>Profile</b></td></tr>
+</table>
+
+<sub>Screenshots from the Flutter web build.</sub>
+
 
 A food delivery app built in Flutter for **Mobile Application Development (MAD)**, Riphah International University, Faculty of Computing.
 Instructor: Mr. Muhammad Usman.
